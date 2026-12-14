@@ -1,0 +1,23 @@
+# Raw network packet captures
+*.pcap
+*.pcapng
+*.cap
+
+# Credentials and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+secrets.json
+
+# macOS system files
+.DS_Store
+.AppleDouble
+__MACOSX/
+
+# Temporary files
+*.tmp
+*.bak
