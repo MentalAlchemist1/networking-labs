@@ -121,7 +121,24 @@ MANAAN-R1 forwards an ICMP echo request from 10.10.10.11 to 192.168.50.11 throug
 
 ![MANAAN-R1 forwards an ICMP echo request from 10.10.10.11 to 192.168.50.11 through Fa0/0 to Fa0/1. The IP addresses remain unchanged while the Ethernet source and destination MAC addresses change.](screenshots/16-router-layer-3-routing.png)
 
-## Final verification notes
+
+## Bonus Mission — The Treaty of Manaan
+
+### 17 — Extended ACL Configuration
+
+Demonstrates the creation and inbound application of
+the REPUBLIC_BORDER and SITH_BORDER access control lists.
+
+![ACL Configuration](screenshots/17-bonus-treaty-of-manaan.webp)
+
+### 18 — Republic Security Verification
+
+![Republic ACL Verification](screenshots/18-acl-republic-verification.png)
+
+### 19 — Sith Security Verification
+
+![Sith ACL Verification](screenshots/19-acl-sith-verification.png)
+
 
 ## Final Verification Notes
 
@@ -134,4 +151,13 @@ MANAAN-R1 forwards an ICMP echo request from 10.10.10.11 to 192.168.50.11 throug
 - All 16 screenshots are retained as supporting technical evidence.
 - The optional ACL security mission is not included in this core lab submission.
 
+**Bonus Security Mission**
+- All 19 screenshots are retained as supporting evidence.
+- The optional Treaty of Manaan security mission was
+  successfully configured and verified.
+- Extended ACLs prevent inter-network communication
+  while preserving local and default gateway access.
+
 **Core Lab Status: COMPLETE**
+
+**Bonus Security Mission: COMPLETE**
